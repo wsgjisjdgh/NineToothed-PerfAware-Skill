@@ -158,6 +158,8 @@ results/
 !optimization_log.md
 !nine_toothed_dsl_spec.md
 !cuda_memory_optimization_guide.md
+!HONOR_CODE.md
+!REFERENCE.md
 *.png
 *.jpg
 *.jpeg
