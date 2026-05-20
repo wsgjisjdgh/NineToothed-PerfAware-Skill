@@ -154,6 +154,10 @@ results/
 *.md
 !README.md
 !UPLOAD.md
+!SKILL.md
+!optimization_log.md
+!nine_toothed_dsl_spec.md
+!cuda_memory_optimization_guide.md
 *.png
 *.jpg
 *.jpeg
