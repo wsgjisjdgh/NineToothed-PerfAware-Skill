@@ -153,6 +153,7 @@ results/
 *.json
 *.md
 !README.md
+!UPLOAD.md
 *.png
 *.jpg
 *.jpeg
